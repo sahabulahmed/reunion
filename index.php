@@ -243,12 +243,12 @@ $statTotal = 2230 + $dbTotal;
             <div class="bg-gradient-to-r from-[#7D2431] via-[#631c26] to-[#7D2431] text-white py-2.5 px-3.5 sm:px-5 md:px-6 rounded-2xl shadow-lg border border-yellow-400/35 flex flex-col md:flex-row items-center justify-between gap-2.5 md:gap-3 text-center md:text-left">
                 
                 <!-- Event Date & Venue -->
-                <div class="flex items-center gap-2.5 sm:gap-3 text-center md:text-left">
+                <div class="flex items-center gap-2.5 sm:gap-3 text-left w-full md:w-auto justify-center md:justify-start">
                     <div class="w-9 h-9 md:w-10 md:h-10 rounded-xl bg-white/10 flex items-center justify-center text-yellow-300 text-base md:text-lg shrink-0 shadow-inner border border-white/15">
                         <i class="fa-regular fa-calendar-check"></i>
                     </div>
-                    <div class="space-y-0.5">
-                        <div class="flex flex-wrap items-center gap-1.5 justify-center md:justify-start">
+                    <div class="space-y-1.5">
+                        <div class="flex flex-wrap items-center gap-1.5 justify-start">
                             <span class="inline-flex items-center px-2.5 py-0.5 bg-yellow-400/20 text-yellow-300 font-bold text-xs sm:text-sm rounded-lg border border-yellow-300/35 tracking-wider font-bengali-clear shadow-sm">
                                 <?= e($eventDateText) ?>
                             </span>
@@ -256,7 +256,7 @@ $statTotal = 2230 + $dbTotal;
                                 • <?= e($eventVenue) ?>
                             </span>
                         </div>
-                        <h4 class="text-xs sm:text-sm font-bold text-white leading-tight">অনুষ্ঠান শুরু হতে বাকি আর মাত্র:</h4>
+                        <h4 class="text-xs sm:text-sm font-bold text-white leading-snug text-left">অনুষ্ঠান শুরু হতে বাকি আর মাত্র:</h4>
                     </div>
                 </div>
 
