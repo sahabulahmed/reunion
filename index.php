@@ -9,7 +9,7 @@ require_once __DIR__ . '/app/Helpers/functions.php';
 // Fetch dynamic event settings
 $eventTitle        = getSetting('event_title', 'সুবর্ণ জয়ন্তী ও ঈদ পুনর্মিলনী - ২০২৭');
 $madrasaName       = getSetting('madrasa_name', 'বেরইল শামসুদ্দিন দাখিল মাদ্রাসা');
-$eventDateText     = getSetting('event_date_text', '১১-১২ মার্চ ২০২৭');
+$eventDateText     = getSetting('event_date_text', '১১ মার্চ ২০২৭');
 $eventDateStart    = getSetting('event_date_start', '2027-03-11 09:00:00');
 $eventVenue        = getSetting('event_venue', 'মাদ্রাসা প্রাঙ্গণ, বেরইল, মাগুরা');
 $formerFee         = (float)getSetting('former_student_fee', '1000');
@@ -344,16 +344,7 @@ $statTotal = 2230 + $dbTotal;
                             <div class="text-gray-700 leading-snug">
                                 <p><strong class="text-gray-900">সকাল :</strong> বরণ ও আলোচনা সভা</p>
                                 <p><strong class="text-gray-900">বিকাল :</strong> সাংস্কৃতিক অনুষ্ঠান</p>
-                            </div>
-                        </div>
-
-                        <!-- Item 2: 12 March -->
-                        <div class="flex items-start gap-2.5">
-                            <div class="bg-[#7D2431] text-white px-2.5 py-1 rounded-lg text-center font-bold text-xs leading-tight whitespace-nowrap shadow-sm font-bengali-clear">
-                                ১২<br>মার্চ
-                            </div>
-                            <div class="text-gray-700 leading-snug">
-                                <p><strong class="text-gray-900">সকাল :</strong> মিলনমেলা ও দোয়া মাহফিল</p>
+                                <p><strong class="text-gray-900">সন্ধ্যা :</strong> মিলনমেলা ও দোয়া মাহফিল</p>
                             </div>
                         </div>
                     </div>

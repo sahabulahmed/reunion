@@ -257,7 +257,7 @@ INSERT INTO `role_permissions` (`role_id`, `permission_id`) VALUES
 INSERT INTO `event_settings` (`tenant_id`, `setting_key`, `setting_value`, `setting_group`, `description`) VALUES
 (1, 'event_title', 'সুবর্ণ জয়ন্তী ও ঈদ পুনর্মিলনী - ২০২৭', 'general', 'অনুষ্ঠানের নাম'),
 (1, 'madrasa_name', 'বেরইল শামসুদ্দিন দাখিল মাদ্রাসা', 'general', 'মাদ্রাসার নাম'),
-(1, 'event_date_text', '১১-১২ মার্চ ২০২৭', 'general', 'অনুষ্ঠানের তারিখ টেক্সট'),
+(1, 'event_date_text', '১১ মার্চ ২০২৭', 'general', 'অনুষ্ঠানের তারিখ টেক্সট'),
 (1, 'event_date_start', '2027-03-11 09:00:00', 'general', 'কাউন্টডাউন টার্গেট সময়'),
 (1, 'event_venue', 'মাদ্রাসা প্রাঙ্গণ, বেরইল, মাগুরা', 'general', 'অনুষ্ঠানের স্থান'),
 (1, 'former_student_fee', '1000', 'finance', 'সাবেক শিক্ষার্থী নিবন্ধন ফি (টাকা)'),

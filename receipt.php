@@ -39,7 +39,7 @@ $academicInfo = ($reg['student_category'] === CAT_FORMER)
 
 $eventTitle = getSetting('event_title', 'সুবর্ণ জয়ন্তী ও ঈদ পুনর্মিলনী - ২০২৭');
 $madrasaName = getSetting('madrasa_name', 'বেরইল শামসুদ্দিন দাখিল মাদ্রাসা');
-$eventDate = getSetting('event_date_text', '১১-১২ মার্চ ২০২৭');
+$eventDate = getSetting('event_date_text', '১১ মার্চ ২০২৭');
 $eventVenue = getSetting('event_venue', 'মাদ্রাসা প্রাঙ্গণ, বেরইল, মাগুরা');
 
 // If PDF requested
