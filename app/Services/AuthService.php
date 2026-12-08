@@ -18,6 +18,23 @@ class AuthService {
      */
     public function login(string $username, string $password): array {
         $username = trim($username);
+        $ip = getClientIp();
+
+        // Rate limiting: max 5 failed login attempts per IP within 15 minutes
+        try {
+            $rlStmt = $this->pdo->prepare("
+                SELECT COUNT(*) FROM audit_logs
+                WHERE action = 'auth.login_failed'
+                  AND ip_address = ?
+                  AND created_at >= (NOW() - INTERVAL 15 MINUTE)
+            ");
+            $rlStmt->execute([$ip]);
+            if ((int)$rlStmt->fetchColumn() >= 5) {
+                return ['success' => false, 'message' => 'অতিরিক্ত ভুল চেষ্টার কারণে ১৫ মিনিটের জন্য লগইন সাময়িকভাবে বন্ধ রাখা হয়েছে।'];
+            }
+        } catch (Exception $e) {
+            // Do not block login if rate-limit check fails
+        }
 
         // Fetch user with role
         $stmt = $this->pdo->prepare("

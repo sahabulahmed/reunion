@@ -16,6 +16,19 @@ if (empty($path) || $path === 'index.php') {
 // Security: sanitize path
 $cleanPath = str_replace(['..', "\0"], '', $path);
 
+// Block direct HTTP access to internal/sensitive directories and files
+$blockedPrefixes = ['config/', 'app/', 'database/', 'tools/', 'storage/', 'vendor/', 'admin/includes/', '.'];
+foreach ($blockedPrefixes as $prefix) {
+    if ($cleanPath === rtrim($prefix, '/') || stripos($cleanPath, $prefix) === 0) {
+        http_response_code(403);
+        exit('Access Denied');
+    }
+}
+if (preg_match('/^(composer\.|vercel\.json|README\.md)/i', $cleanPath)) {
+    http_response_code(403);
+    exit('Access Denied');
+}
+
 // Normalize any accidentally prefixed /auth/admin paths
 if (strpos($cleanPath, 'auth/admin/') === 0) {
     $cleanPath = substr($cleanPath, 5);

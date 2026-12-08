@@ -33,9 +33,6 @@ class Database {
                 self::$instance = new PDO($dsn, $user, $pass, $options);
             } catch (PDOException $e) {
                 error_log("Database connection failed: " . $e->getMessage());
-                if (isset($_GET['debug'])) {
-                    die("DB Error: " . $e->getMessage() . " | Resolved Host: " . var_export($host, true) . " | getenv: " . var_export(getenv('DB_HOST'), true) . " | SERVER: " . var_export($_SERVER['DB_HOST'] ?? null, true));
-                }
                 die("ডাটাবেজ সংযোগে সমস্যা হয়েছে। দয়া করে কিছুক্ষণ পর আবার চেষ্টা করুন।");
             }
         }

@@ -10,6 +10,13 @@ if (file_exists(APP_ROOT . '/vendor/autoload.php')) {
     require_once APP_ROOT . '/vendor/autoload.php';
 }
 
+// HTTP Security Headers
+if (PHP_SAPI !== 'cli' && !headers_sent()) {
+    header('X-Frame-Options: SAMEORIGIN');
+    header('X-Content-Type-Options: nosniff');
+    header('Referrer-Policy: strict-origin-when-cross-origin');
+}
+
 // Database-backed Session Handler for multi-instance / Serverless persistence (e.g. Vercel)
 class DatabaseSessionHandler implements SessionHandlerInterface {
     private function getDb(): ?PDO {
