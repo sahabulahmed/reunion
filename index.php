@@ -493,8 +493,11 @@ $statTotal = 2230 + $dbTotal;
                                 <select name="prev_class" class="w-full h-10 sm:h-11 border border-gray-300 rounded-xl text-[11px] sm:text-xs md:text-sm pl-2.5 sm:pl-11 focus:outline-none focus:ring-2 focus:ring-[#7D2431] bg-white">
                                     <option value="">শ্রেণি নির্বাচন করুন</option>
                                     <option value="দাখিল">দাখিল</option>
-                                    <option value="আলিম">আলিম</option>
-                                    <option value="ফাজিল">ফাজিল</option>
+                                    <option value="৯ম শ্রেণি">৯ম শ্রেণি</option>
+                                    <option value="৮ম শ্রেণি">৮ম শ্রেণি</option>
+                                    <option value="৭ম শ্রেণি">৭ম শ্রেণি</option>
+                                    <option value="৬ষ্ঠ শ্রেণি">৬ষ্ঠ শ্রেণি</option>
+                                    <option value="৫ম শ্রেণি">৫ম শ্রেণি</option>
                                     <option value="অন্যান্য">অন্যান্য</option>
                                 </select>
                             </div>
