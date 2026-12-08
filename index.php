@@ -224,7 +224,7 @@ $statTotal = 2230 + $dbTotal;
         <div class="hidden md:block max-w-6xl xl:max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <a href="#registration" class="block relative group cursor-pointer" title="নিবন্ধন করতে ক্লিক করুন">
                 <div class="rounded-2xl md:rounded-3xl overflow-hidden shadow-2xl border-2 border-[#C69A45]/40">
-                    <img src="<?= getBaseUrl() ?>/assets/images/hero_banner.jpg" 
+                    <img src="<?= getBaseUrl() ?>/assets/images/hero_banner.jpg?v=<?= filemtime(__DIR__ . '/assets/images/hero_banner.jpg') ?>" 
                          alt="সুবর্ণ জয়ন্তী ও ঈদ পুনর্মিলনী - ২০২৭" 
                          class="w-full h-auto block transition duration-300 group-hover:scale-[1.01]">
                 </div>
