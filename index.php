@@ -420,7 +420,7 @@ $statTotal = 2230 + $dbTotal;
                 <ul class="space-y-2 text-xs md:text-sm text-gray-700">
                     <li class="flex items-start gap-2">
                         <i class="fa-solid fa-check text-emerald-600 mt-1"></i>
-                        <span>শিক্ষার্থীর সঙ্গে নিজের পরিবারের সদস্য ছাড়া অন্য কাউকে গ্রহণ করা যাবে না।</span>
+                        <span>শিক্ষার্থীর সঙ্গে নিজের পরিবারের সদস্য ছাড়া অন্য কাউকে গ্রহণ করা হবে না।</span>
                     </li>
                     <li class="flex items-start gap-2">
                         <i class="fa-solid fa-check text-emerald-600 mt-1"></i>
